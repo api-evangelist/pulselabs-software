@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AnswerQuill · Review article sourcing is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://pulselabs.software/
+AnswerQuill provides a suite of tools for reviewing and sourcing articles, helping users verify content quality and gather reliable sources. The platform offers features such as citation checking, plagiarism detection, and source credibility scoring, aimed at journalists, researchers, and content creators seeking trustworthy information.
+
+**Areas:** Company · Content · Citation · Verification · Media
+
+## AnswerQuill · Review article sourcing on APIs.io
+
+Everything profiled for AnswerQuill · Review article sourcing is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pulselabs-software/](https://apis.io/providers/pulselabs-software/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [CorkVote](https://apis.io/apis/pulselabs-software/corkvote/) — CorkVote API for managing ideas, votes, comments and webhooks.
+- [CorkVote API API](https://apis.io/apis/pulselabs-software/corkvote-api-api/) — Read and change your board from your own code. Make a key in Settings, Developers and send it as Authorization: Bearer cvk_... with every call. 10,000 calls…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CommentCreate](https://apis.io/schemas/pulselabs-software/pulselabs-software-comment-create/)
+- [IdeaCreate](https://apis.io/schemas/pulselabs-software/pulselabs-software-idea-create/)
+- [IdeaUpdate](https://apis.io/schemas/pulselabs-software/pulselabs-software-idea-update/)
+- [Me](https://apis.io/schemas/pulselabs-software/pulselabs-software-me/)
+- [UpdateChange](https://apis.io/schemas/pulselabs-software/pulselabs-software-update-change/)
+- [UpdateCreate](https://apis.io/schemas/pulselabs-software/pulselabs-software-update-create/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pulselabs Software Context](https://apis.io/jsonld/pulselabs-software/pulselabs-software-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AnswerQuill · Review article sourcing API Rules](https://apis.io/rules/pulselabs-software/pulselabs-software-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AnswerQuill · Review article sourcing Domain Security](https://apis.io/security/pulselabs-software/pulselabs-software-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://pulselabs.software/)
+- [Getting started](https://trailnudge.pulselabs.software/)
+- [Support](https://www.pulselabs.software/support/)
+- [Changelog](https://roundsigned.pulselabs.software/changelog)
+- [Blog](https://www.pulselabs.software/blog/)
+- [Privacy policy](https://www.pulselabs.software/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 38.2** — thin · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 60.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 8.5 |
+
+**Agent readiness 17.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | derived (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pulselabs-software/](https://apis.io/providers/pulselabs-software/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AnswerQuill · Review article sourcing: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pulselabs-software/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
